@@ -2,6 +2,6 @@
   "key": "data-entry",
   "name": "Data entry",
   "description": "Enter a family in one go: parents, new or from the tree, the marriage and the children.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "pluginApi": "1.0"
 }
